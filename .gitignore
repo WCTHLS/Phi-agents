@@ -84,6 +84,7 @@ desktop.ini
 
 # Client-facing planning document (draft, classification not yet confirmed). Kept local, not in Git.
 /Pharmaceutical AI Platform - PRD.docx
+/Manual workflow Literature and regulatory search.pptx
 
 # Claude Code local settings
 .claude/settings.local.json

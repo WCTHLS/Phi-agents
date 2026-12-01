@@ -21,8 +21,6 @@ from pharma_ai.features.research.answer_writer import (
     QUOTING_MODE,
 )
 from pharma_ai.features.research.llm_writer import (
-    RETRY_FAILED_NOTE,
-    RETRY_NOTE,
     SCHEMA,
     SCHEMA_NAME,
     SYSTEM_PROMPT,
@@ -259,14 +257,11 @@ def test_a_hostile_sentence_that_really_is_in_a_document_can_still_be_quoted() -
     assert result.citations[0]["title"] == "FDA Nitrosamine Guidance"
 
 
-def test_a_model_that_picks_nothing_twice_is_respected_and_not_overridden_by_word_matching() -> (
-    None
-):
+def test_a_model_that_picks_nothing_is_respected_and_not_overridden_by_word_matching() -> None:
     model = FakeModel(picks())
     result = answer_question(QUESTION, fused(hit()), writer(model))
-    assert result.withheld and len(model.calls) == 2  # asked, then asked once more
-    assert result.evidence_gaps[:2] == [
-        RETRY_NOTE,
+    assert result.withheld and len(model.calls) == 1  # asked once, and not asked again
+    assert result.evidence_gaps[:1] == [
         "The language model chose no passage as an answer to the question.",
     ]
     assert result.mode == "fake:model" and result.sent_to == "groq"
@@ -379,7 +374,7 @@ def test_a_piece_that_is_too_long_is_never_cut_down_and_the_reviewer_is_told() -
     assert only_long.withheld and any("longer than" in g for g in only_long.evidence_gaps)
 
 
-# --- the partial-answer rule and the retry (decision log D27) ----------------------------------
+# --- the partial-answer rule, and no second ask (decision log D27, D29) -----------------------
 
 
 def test_the_model_is_told_to_answer_the_part_of_a_question_the_documents_cover() -> None:
@@ -387,21 +382,18 @@ def test_the_model_is_told_to_answer_the_part_of_a_question_the_documents_cover(
     assert "only when no part of the question is answered" in SYSTEM_PROMPT
 
 
-def test_a_first_reply_that_picks_nothing_is_followed_by_a_second_ask_and_it_is_said() -> None:
+def test_a_first_reply_that_picks_nothing_is_not_asked_again() -> None:
     model = FakeModel([picks(), picks((1, NDMA))])
     result = answer_question(QUESTION, fused(hit()), writer(model))
-    assert len(model.calls) == 2 and model.calls[0] == model.calls[1]
-    assert result.verified and not result.withheld
-    assert [c["quoted_evidence"] for c in result.citations] == [NDMA]
-    assert result.evidence_gaps[0] == RETRY_NOTE  # the reader and the reviewer can see it
+    assert len(model.calls) == 1
+    assert result.withheld and not result.citations
 
 
-def test_a_first_reply_that_picks_something_is_not_asked_again() -> None:
+def test_a_first_reply_that_picks_something_is_asked_once() -> None:
     model = FakeModel([picks((1, NDMA)), picks((1, NDEA))])
     result = answer_question(QUESTION, fused(hit()), writer(model))
     assert len(model.calls) == 1
     assert [c["quoted_evidence"] for c in result.citations] == [NDMA]
-    assert RETRY_NOTE not in result.evidence_gaps
 
 
 def test_a_reply_that_cannot_be_read_falls_back_at_once_without_a_second_ask() -> None:
@@ -411,20 +403,9 @@ def test_a_reply_that_cannot_be_read_falls_back_at_once_without_a_second_ask() -
     assert "could not be used" in result.evidence_gaps[0]
 
 
-def test_if_the_second_try_cannot_reach_the_model_the_first_answer_stands_and_says_so() -> None:
-    model = FakeModel([picks(), LlmUnavailable("groq answered with HTTP 429")])
-    result = answer_question(QUESTION, fused(hit()), writer(model))
-    assert len(model.calls) == 2 and result.withheld and result.mode == "fake:model"
-    assert result.evidence_gaps[0] == RETRY_FAILED_NOTE  # word matching did not step in
-    assert result.sent_to == "groq"
-
-
-def test_a_first_reply_with_only_over_long_pieces_is_asked_again_and_both_notes_are_kept() -> None:
+def test_a_first_reply_with_only_over_long_pieces_is_withheld_and_says_so() -> None:
     passage = hit(NDMA + " " + "x" * MAX_QUOTE_CHARS)
     model = FakeModel([picks((1, passage.text)), picks((1, passage.text), (1, NDMA))])
     result = answer_question(QUESTION, fused(passage), writer(model))
-    assert len(model.calls) == 2 and result.verified
-    assert [c["quoted_evidence"] for c in result.citations] == [NDMA]
-    assert result.evidence_gaps[0] == RETRY_NOTE
-    # One over-long piece in each reply: the count covers both asks.
-    assert result.evidence_gaps[1].startswith("2 piece(s) chosen by the language model were longer")
+    assert len(model.calls) == 1 and result.withheld
+    assert result.evidence_gaps[0].startswith("1 piece(s) chosen by the language model were longer")

@@ -134,13 +134,6 @@ def parse_reply(reply: str, passages: Sequence[ChunkHit]) -> tuple[list[Quote], 
     return quotes, too_long
 
 
-# Said in the evidence gaps when the model was asked a second time (decision log D27).
-RETRY_NOTE = "The language model's first reply picked nothing, so it was asked a second time."
-RETRY_FAILED_NOTE = (
-    "The language model's first reply picked nothing, and it could not be reached for a second try."
-)
-
-
 class LlmQuoteWriter(AnswerWriter):
     """Asks a language model to pick the sentences to quote; falls back to word matching."""
 
@@ -187,16 +180,8 @@ class LlmQuoteWriter(AnswerWriter):
                 sent_to=self._provider,
             )
         notes: tuple[str, ...] = ()
-        if not quotes:
-            # The hosted model sometimes picks nothing for a question it can answer, and then
-            # picks correctly when asked again. One more try, said openly in the gaps.
-            try:
-                quotes, again_too_long = self._ask(question, passages)
-                too_long += again_too_long
-                notes = (RETRY_NOTE,)
-            except LlmUnavailable as exc:
-                logger.warning("Language model not reachable for the second try: %s", exc)
-                notes = (RETRY_FAILED_NOTE,)
+        # One ask only. A second ask for an empty first reply was tried (decision log D27) and
+        # removed (D29): on gpt-oss-120b it fired on every withheld question and never recovered one.
         if too_long:
             note = (
                 f"{too_long} piece(s) chosen by the language model were longer than "

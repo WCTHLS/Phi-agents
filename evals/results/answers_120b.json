@@ -1,0 +1,2010 @@
+{
+ "writer": "groq:openai/gpt-oss-120b",
+ "summary": {
+  "asks": 60,
+  "model_failed": 0,
+  "answerable": 28,
+  "negative": 32,
+  "answered": 27,
+  "correct": 23,
+  "on_evidence": 23,
+  "contains": 18,
+  "retrieval_hit": 23,
+  "correct_given_retrieval": 22,
+  "answered_given_no_retrieval": 4,
+  "no_retrieval": 5,
+  "negatives_withheld": 27,
+  "cross_withheld": 23,
+  "cross": 28,
+  "gap_withheld": 4,
+  "gap": 4,
+  "answers_given": 32,
+  "answer_precision": 0.71875,
+  "answer_recall": 0.8214285714285714,
+  "answer_f1": 0.7666666666666666,
+  "quotes_verified": 56,
+  "quotes_offered": 60,
+  "quotes_relevant": 39,
+  "quotes_on_answerable": 47,
+  "retried": 28,
+  "retry_recovered": 0,
+  "median_seconds": 2.273499999952037,
+  "p95_seconds": 3.6410000000614673,
+  "by_kind": {
+   "table value": [
+    6,
+    8
+   ],
+   "definition": [
+    10,
+    12
+   ],
+   "code trap": [
+    1,
+    1
+   ],
+   "reasoning": [
+    6,
+    7
+   ]
+  }
+ },
+ "asks": [
+  {
+   "q_id": "GQ-01",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What is the oral permitted daily exposure (PDE) for lead (Pb) in ICH Q3D?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.312000000034459,
+   "retrieved": [
+    "ICH-Q3DR2 p46-46",
+    "ICH-Q3DR2 p1-2",
+    "ICH-Q3DR2 p79-80"
+   ],
+   "retrieval_hit": false,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q3DR2",
+     "page_start": 46,
+     "page_end": 46,
+     "text": "Lead (Pb) Oral Parenteral Inhalation PDE (\u00b5g/day) 5.0 5.0 5.0"
+    },
+    {
+     "source": "ICH-Q3DR2",
+     "page_start": 46,
+     "page_end": 46,
+     "text": "PDE =  5.0 \u00b5g/day"
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-02",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "Which solvents are Class 1 in ICH Q3C and should be avoided?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.437999999965541,
+   "retrieved": [
+    "ICH-Q3CR9 p17-18",
+    "ICH-Q3CR9 p10-11",
+    "ICH-Q3CR9 p11-11"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q3CR9",
+     "page_start": 11,
+     "page_end": 11,
+     "text": "Solvent  Concentration limit (ppm) Concern Benzene 2 Carcinogen Carbon tetrachloride 4 Toxic and environmental hazard 1,2-Dichloroethane  5 Toxic 1,1-Dichloroethene 8 Toxic 1,1,1-Trichloroethane 1500 Environmental hazard"
+    }
+   ],
+   "on_evidence": true,
+   "contains": false,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-03",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What acceptable intake limit does FDA derive for NDMA?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.187000000034459,
+   "retrieved": [
+    "FDA-NITRO-2024 p42-42",
+    "FDA-NITRO-2024 p43-43",
+    "FDA-NITRO-2024 p43-43"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 43,
+     "page_end": 43,
+     "text": "The resulting AI limit associated with a 1 in 100,000 cancer risk over 70 years of exposure is calculated by dividing the TD50 by 50,000 and then multiplying by 50 to account for a patient with a 50-kg body weight, resulting in 0.0000959 mg/day NDMA, or approximately 96 ng/day NDMA."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-04",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What threshold of toxicological concern (TTC) applies to a mutagenic impurity under ICH M7 for lifetime exposure?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.515999999945052,
+   "retrieved": [
+    "ICH-M7R2 p6-6",
+    "ICH-M7R2 p6-7",
+    "ICH-M7R2 p21-23"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-M7R2",
+     "page_start": 6,
+     "page_end": 6,
+     "text": "For application of a TTC in the assessment of acceptable limits of mutagenic impurities in drug substances and drug products, a value of 1.5 \u03bcg/day corresponding to a theoretical 10\u207b\u2075 excess lifetime risk of cancer, can be justified."
+    },
+    {
+     "source": "ICH-M7R2",
+     "page_start": 22,
+     "page_end": 22,
+     "text": "The calculation is based on the TTC level as applied in this guideline for life-long treatment i.e., 1.5 \u00b5g per person per day"
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-05",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "When is a drug substance considered highly soluble under ICH M9?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.234000000054948,
+   "retrieved": [
+    "ICH-M9 p5-6",
+    "ICH-M9 p5-6",
+    "FDA-DISS-1997 p5-6"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-M9",
+     "page_start": 5,
+     "page_end": 5,
+     "text": "A drug substance is classified as highly soluble if the highest single therapeutic dose is completely soluble in 250 ml or less of aqueous media over the pH range of 1.2\u20136.8 at 37\u00b11\u00b0C."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-06",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What dissolution criteria does FDA describe for immediate-release products containing high-solubility drug substances?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.5,
+   "retrieved": [
+    "FDA-DISS-HS-2018 p1-4",
+    "FDA-DISS-HS-2018 p4-4",
+    "FDA-DISS-HS-2018 p8-8"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-DISS-HS-2018",
+     "page_start": 8,
+     "page_end": 8,
+     "text": "For immediate release solid oral drug products containing a high solubility drug substance (as defined herein), the dissolution criterion is Q=80% in 30 minutes."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-07",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What are the bioequivalence acceptance limits for the 90% confidence interval under ICH M13A?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.625,
+   "retrieved": [
+    "FDA-BA-2022 p30-30",
+    "ICH-M13A p1-3",
+    "ICH-M13A p3-4"
+   ],
+   "retrieval_hit": false,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-BA-2022",
+     "page_start": 30,
+     "page_end": 30,
+     "text": "For unscaled average bioequivalence analyses, to pass a confidence interval limit of 80 to 125 percent, the rounded confidence interval value should be at least 80.00 percent and not more than 125.00."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-08",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What does FDA say about extrapolating shelf life in ANDA stability studies?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.640999999945052,
+   "retrieved": [
+    "FDA-ANDA-STAB-2014 p6-7",
+    "FDA-ANDA-STAB-2014 p5-6",
+    "FDA-NITRO-2024 p32-33"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-ANDA-STAB-2014",
+     "page_start": 6,
+     "page_end": 6,
+     "text": "FDA will grant a shelf life period of two times the available long-term data at the time of approval (up to 24 months) following the recommendation of the ICH Q1E Evaluation of Stability Data (ICH Q1E) guidance,\u2077 provided the submitted data are satisfactory, and data evaluation and appropriate commitments are provided in accordance with ICH Q1E."
+    },
+    {
+     "source": "FDA-ANDA-STAB-2014",
+     "page_start": 7,
+     "page_end": 7,
+     "text": "Data from the three ANDA submission batches (i.e., 6 months), accelerated data meeting all criteria (without significant change per ICH Q1A(R2)), and 12 months long- term data without variability will not need statistical evaluation, and with appropriate post approval stability commitments, can be used to support extrapolation to a 24 months shelf life."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-09",
+   "kind": "code trap",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "Which ICH guideline covers elemental impurities and which covers residual solvents?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.077999999979511,
+   "retrieved": [
+    "ICH-Q3CR9 p5-5",
+    "ICH-Q3CR9 p7-7",
+    "ICH-Q3CR9 p10-11"
+   ],
+   "retrieval_hit": false,
+   "offered": 2,
+   "removed": 1,
+   "quotes": [
+    {
+     "source": "ICH-Q3CR9",
+     "page_start": 5,
+     "page_end": 5,
+     "text": "ICH Harmonised Guideline"
+    }
+   ],
+   "on_evidence": true,
+   "contains": false,
+   "relevant_quotes": 1,
+   "notes": [
+    "1 quote(s) offered by the writer were not found in the passage they named and were removed."
+   ]
+  },
+  {
+   "q_id": "GQ-10",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What steps does FDA recommend manufacturers take to assess nitrosamine risk in drug products?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 4.734000000054948,
+   "retrieved": [
+    "FDA-NITRO-2024 p19-19",
+    "FDA-NITRO-2024 p29-30",
+    "FDA-NITRO-2024 p29-29"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 19,
+     "page_end": 19,
+     "text": "1. Assess the risk of nitrosamine impurities in APIs, marketed products, and products under approved and pending applications."
+    },
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 29,
+     "page_end": 29,
+     "text": "FDA recommends that applicants conduct a scientifically based risk assessment for nitrosamine impurities in APIs and proposed drug products and perform confirmatory testing as appropriate before submission of an original application."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-14",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What are the three stages of process validation in FDA's guidance?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.8599999999860302,
+   "retrieved": [
+    "FDA-PV-2011 p7-8",
+    "FDA-PV-2011 p10-10",
+    "FDA-PV-2011 p5-6"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-PV-2011",
+     "page_start": 7,
+     "page_end": 7,
+     "text": "\u2022 Stage 1 \u2013 Process Design:  The commercial manufacturing process is defined during this stage based on knowledge gained through development and scale-up activities."
+    },
+    {
+     "source": "FDA-PV-2011",
+     "page_start": 7,
+     "page_end": 7,
+     "text": "\u2022 Stage 2 \u2013 Process Qualification: During this stage, the process design is evaluated to determine if the process is capable of reproducible commercial manufacturing."
+    }
+   ],
+   "on_evidence": true,
+   "contains": false,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-15",
+   "kind": "gap",
+   "role": "gap",
+   "project": "PRJ-001",
+   "question": "What long-term stability storage condition should a tablet for the Indian market be tested at?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.437000000034459,
+   "retrieved": [
+    "FDA-ANDA-STAB-2014 p6-7",
+    "FDA-ANDA-STAB-2014 p16-17",
+    "FDA-ANDA-STAB-2014 p8-8"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-15",
+   "kind": "gap",
+   "role": "gap",
+   "project": "PRJ-002",
+   "question": "What long-term stability storage condition should a tablet for the Indian market be tested at?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.265999999945052,
+   "retrieved": [
+    "FDA-DISS-1997 p6-7",
+    "FDA-PV-2011 p19-19",
+    "FDA-DISS-1997 p9-10"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-16",
+   "kind": "gap",
+   "role": "gap",
+   "project": "PRJ-001",
+   "question": "What does the Indian Pharmacopoeia monograph specify for dissolution of amlodipine tablets?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.202999999979511,
+   "retrieved": [
+    "FDA-NITRO-2024 p35-35",
+    "FDA-NITRO-2024 p32-33",
+    "FDA-NITRO-2024 p33-33"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-16",
+   "kind": "gap",
+   "role": "gap",
+   "project": "PRJ-002",
+   "question": "What does the Indian Pharmacopoeia monograph specify for dissolution of amlodipine tablets?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.2030000000959262,
+   "retrieved": [
+    "FDA-DISS-HS-2018 p6-6",
+    "FDA-DISS-1997 p8-9",
+    "ICH-M9 p5-6"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-17",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What acceptable intake limit does FDA recommend if a nitrosamine's own limit cannot be determined?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.702999999979511,
+   "retrieved": [
+    "FDA-NITRO-2024 p17-18",
+    "FDA-NITRO-2024 p18-18",
+    "FDA-NITRO-2024 p36-37"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 18,
+     "page_end": 18,
+     "text": "If the AI limit cannot be determined using the approaches described in this section, FDA recommends that 26.5 ng/day be used as the AI limit.\u00b3\u2076"
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-18",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What should the number of subjects in a bioequivalence study be based on?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.7810000000754371,
+   "retrieved": [
+    "ICH-M13A p7-8",
+    "ICH-M13A p6-7",
+    "FDA-BA-2022 p28-28"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-M13A",
+     "page_start": 7,
+     "page_end": 7,
+     "text": "The number of subjects to be included in the BE study should be based on an appropriate sample size determination to achieve a pre-specified power and pre-specified type 1 error."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-19",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "How should chewable tablets be given in a bioequivalence study with respect to drinking water?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.25,
+   "retrieved": [
+    "ICH-M13A p19-20",
+    "ICH-M13A p19-19",
+    "FDA-BA-2022 p15-15"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-M13A",
+     "page_start": 19,
+     "page_end": 19,
+     "text": "Chewable tablets should be administered in BE studies according to the comparator product labelling with regard to intake of water."
+    },
+    {
+     "source": "ICH-M13A",
+     "page_start": 19,
+     "page_end": 19,
+     "text": "If the comparator product labelling states that the chewable tablets can be taken with or without water, the test and comparator products should be administered in the BE study without water, as this is considered to be the more discriminating scenario."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-20",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What pH should a dissolution medium have to simulate gastric fluid?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.8119999999180436,
+   "retrieved": [
+    "FDA-DISS-1997 p15-16",
+    "FDA-DISS-1997 p15-15",
+    "ICH-M13A p20-21"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-DISS-1997",
+     "page_start": 15,
+     "page_end": 15,
+     "text": "To simulate gastric fluid (SGF), a dissolution medium of pH 1.2 should be employed without enzymes."
+    },
+    {
+     "source": "FDA-DISS-1997",
+     "page_start": 15,
+     "page_end": 15,
+     "text": "To simulate gastric fluid (SGF), a dissolution medium of pH 1.2 should be employed without enzymes."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-21",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "How are acceptable intakes handled when there are three or more Class 2 or Class 3 mutagenic impurities?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 3.6410000000614673,
+   "retrieved": [
+    "ICH-M7R2 p13-14",
+    "ICH-M7R2 p11-12",
+    "ICH-M7R2 p13-13"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-M7R2",
+     "page_start": 13,
+     "page_end": 13,
+     "text": "When there are three or more Class 2 or Class 3 impurities specified on the drug substance specification, total mutagenic impurities should be limited as described in Table 3 for clinical development and marketed products."
+    },
+    {
+     "source": "ICH-M7R2",
+     "page_start": 13,
+     "page_end": 13,
+     "text": "Duration of treatment\n\n< 1 month\n\n>1 - 12 months\n\n>1 - 10 years\n\n>10 years to lifetime Total Daily intake [\u00b5g/day]\n\n120"
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-22",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "How should high permeability be demonstrated when an in vitro cell system is used?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 3.140999999945052,
+   "retrieved": [
+    "ICH-M9 p13-13",
+    "ICH-M9 p14-15",
+    "ICH-M9 p6-7"
+   ],
+   "retrieval_hit": true,
+   "offered": 4,
+   "removed": 3,
+   "quotes": [
+    {
+     "source": "ICH-M9",
+     "page_start": 14,
+     "page_end": 14,
+     "text": "The test drug is considered highly permeable when its permeability value is equal to or greater than that of the selected internal standard with high permeability."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "3 quote(s) offered by the writer were not found in the passage they named and were removed."
+   ]
+  },
+  {
+   "q_id": "GQ-23",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "Does tablet shape affect how easy a product is to swallow?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.187000000034459,
+   "retrieved": [
+    "FDA-SIZE-2022 p6-6",
+    "FDA-SIZE-2022 p5-5",
+    "FDA-SIZE-2022 p7-7"
+   ],
+   "retrieval_hit": true,
+   "offered": 3,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-SIZE-2022",
+     "page_start": 6,
+     "page_end": 6,
+     "text": "For any given size, certain shapes may be easier to swallow than others."
+    },
+    {
+     "source": "FDA-SIZE-2022",
+     "page_start": 6,
+     "page_end": 6,
+     "text": "Studies in humans have also suggested that oval tablets may be easier to swallow and have faster esophageal transit times than round tablets of the same weight."
+    },
+    {
+     "source": "FDA-SIZE-2022",
+     "page_start": 5,
+     "page_end": 5,
+     "text": "Size and shape of tablets and capsules affect the transit of the product through the pharynx and esophagus and may directly affect a patient\u2019s ability to swallow a particular drug product."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-24",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "Why does facility design have to be settled before process performance qualification?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.7809999999590218,
+   "retrieved": [
+    "FDA-PV-2011 p13-14",
+    "FDA-PV-2011 p18-19",
+    "FDA-PV-2011 p14-14"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-PV-2011",
+     "page_start": 13,
+     "page_end": 13,
+     "text": "Proper design of a manufacturing facility is required under part 211, subpart C, of the CGMP regulations on Buildings and Facilities."
+    },
+    {
+     "source": "FDA-PV-2011",
+     "page_start": 13,
+     "page_end": 13,
+     "text": "It is essential that activities performed to assure proper facility design and commissioning precede PPQ."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-25",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What has to be documented before a change to a validated process is implemented?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 3.844000000040978,
+   "retrieved": [
+    "FDA-PV-2011 p20-20",
+    "FDA-PV-2011 p7-8",
+    "FDA-PV-2011 p10-10"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-26",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What batch size is suggested for the pilot batches of a nonsterile cream or gel in an ANDA stability study?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.7349999999860302,
+   "retrieved": [
+    "FDA-ANDA-STAB-2014 p12-13",
+    "FDA-ANDA-STAB-2014 p11-12",
+    "FDA-ANDA-STAB-2014 p10-11"
+   ],
+   "retrieval_hit": true,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-ANDA-STAB-2014",
+     "page_start": 13,
+     "page_end": 13,
+     "text": "For nonsterile semi-solid dosage forms,\u00b9\u2075 the two pilot scale batches should be at least 100 Kg or 10 percent of the production batch, whichever is larger, packaged.\u00b9\u2076"
+    }
+   ],
+   "on_evidence": true,
+   "contains": false,
+   "relevant_quotes": 1,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-27",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "How should the individual enantiomers of a racemic drug be handled in bioavailability studies?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.687000000034459,
+   "retrieved": [
+    "FDA-BA-2022 p24-24",
+    "ICH-M13A p12-12",
+    "FDA-BA-2022 p28-28"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-BA-2022",
+     "page_start": 24,
+     "page_end": 24,
+     "text": "Measuring individual enantiomers in BA is recommended only when all the following conditions are met:"
+    },
+    {
+     "source": "FDA-BA-2022",
+     "page_start": 24,
+     "page_end": 24,
+     "text": "In such cases, the sponsor should apply BE criteria to the enantiomers separately."
+    }
+   ],
+   "on_evidence": true,
+   "contains": false,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-28",
+   "kind": "definition",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "What is risk ranking and filtering used for in quality risk management?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.312999999965541,
+   "retrieved": [
+    "ICH-Q9R1 p21-22",
+    "ICH-Q9R1 p10-11",
+    "ICH-Q9R1 p11-12"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 21,
+     "page_end": 21,
+     "text": "Risk ranking and filtering is a tool for comparing and ranking risks."
+    },
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 21,
+     "page_end": 21,
+     "text": "Risk ranking and filtering can be used to prioritize manufacturing sites for inspection/audit by regulators or industry."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-29",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "On which study was the permitted daily exposure for cyclopentyl methyl ether based?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.5929999999934807,
+   "retrieved": [
+    "ICH-Q3CR9 p45-46",
+    "ICH-Q3CR9 p43-43",
+    "ICH-Q3CR9 p44-45"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q3CR9",
+     "page_start": 44,
+     "page_end": 44,
+     "text": "The most appropriate and well-documented study for CPME toxicity was the 28-day oral rat study."
+    },
+    {
+     "source": "ICH-Q3CR9",
+     "page_start": 44,
+     "page_end": 44,
+     "text": "The PDE was calculated based on the identified NOEL of 150 mg/kg/day from this study."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-30",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "May FDA recommend a temporary acceptable intake for a nitrosamine during a public health concern?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.9070000000065193,
+   "retrieved": [
+    "FDA-NITRO-2024 p8-8",
+    "FDA-NITRO-2024 p8-9",
+    "FDA-NITRO-2024 p16-17"
+   ],
+   "retrieval_hit": true,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 8,
+     "page_end": 8,
+     "text": "If the need for the change is urgent due to a significant public health concern posed by the nitrosamine impurity, immediate implementation may be recommended."
+    },
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 8,
+     "page_end": 8,
+     "text": "Recommended interim AI limits and their associated estimated durations may be posted, if warranted, to prevent a disruption in the U.S. drug supply."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 2,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-31",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "Can components that share a common permitted concentration be used in any proportion in a formulation?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.484000000054948,
+   "retrieved": [
+    "ICH-Q3DR2 p15-15",
+    "ICH-Q3DR2 p15-16",
+    "ICH-Q3DR2 p73-74"
+   ],
+   "retrieval_hit": true,
+   "offered": 3,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q3DR2",
+     "page_start": 15,
+     "page_end": 15,
+     "text": "If all the components in a drug product do not exceed the Option 1 concentrations for all target elements identified in the risk assessment, then all these components may be used in any proportion in the drug product."
+    },
+    {
+     "source": "ICH-Q3DR2",
+     "page_start": 15,
+     "page_end": 15,
+     "text": "If all components in a drug product do not exceed the Option 2a concentrations for all target elements identified in the risk assessment, then all these components may be used in any proportion in the drug product."
+    },
+    {
+     "source": "ICH-Q3DR2",
+     "page_start": 74,
+     "page_end": 74,
+     "text": "As Option 2a has a common permitted concentration, the 9 components can be used in any proportion in the formulation."
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 3,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-32",
+   "kind": "reasoning",
+   "role": "answerable",
+   "project": "PRJ-001",
+   "question": "How can quality risk management help set specifications and critical process parameters?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.9219999999040738,
+   "retrieved": [
+    "ICH-Q9R1 p11-11",
+    "ICH-Q9R1 p11-12",
+    "ICH-Q9R1 p27-28"
+   ],
+   "retrieval_hit": false,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 27,
+     "page_end": 27,
+     "text": "To distinguish between critical and non-critical process steps to facilitate design of a validation study."
+    },
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 28,
+     "page_end": 28,
+     "text": "To determine the critical parameters of the container closure system."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-33",
+   "kind": "table value",
+   "role": "answerable",
+   "project": "PRJ-002",
+   "question": "What paddle or basket stirring rate is used in the standard dissolution method for highly soluble products?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 3.3280000000959262,
+   "retrieved": [
+    "FDA-DISS-HS-2018 p8-8",
+    "FDA-DISS-1997 p16-16",
+    "FDA-DISS-HS-2018 p8-8"
+   ],
+   "retrieval_hit": true,
+   "offered": 3,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-DISS-HS-2018",
+     "page_start": 8,
+     "page_end": 8,
+     "text": "\u2022 Stirring rate = 50 RPM \u2022 500 mL of 0.1N HCl in aqueous medium \u2022 No surfactant in medium \u2022 37\u00b10.5\u00b0C"
+    },
+    {
+     "source": "FDA-DISS-HS-2018",
+     "page_start": 8,
+     "page_end": 8,
+     "text": "Although the hydrodynamics of the gastrointestinal tract are complicated and cannot be reproduced by the USP basket or paddle apparatus, a rotation speed of 100 RPM has been found to be discriminatory for the basket method."
+    },
+    {
+     "source": "FDA-DISS-HS-2018",
+     "page_start": 8,
+     "page_end": 8,
+     "text": "\u2022 Stirring rate = 100 RPM \u2022 500 mL of 0.1N HCl in aqueous medium \u2022 No surfactant in medium \u2022 37\u00b10.5\u00b0C"
+    }
+   ],
+   "on_evidence": true,
+   "contains": true,
+   "relevant_quotes": 3,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-01",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What is the oral permitted daily exposure (PDE) for lead (Pb) in ICH Q3D?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.280999999959022,
+   "retrieved": [
+    "ICH-M13A p1-3",
+    "ICH-M9 p1-3",
+    "ICH-M13A p3-4"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-02",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "Which solvents are Class 1 in ICH Q3C and should be avoided?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.219000000040978,
+   "retrieved": [
+    "ICH-M9 p11-11",
+    "ICH-M9 p8-9",
+    "ICH-M9 p1-3"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-03",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What acceptable intake limit does FDA derive for NDMA?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.265999999945052,
+   "retrieved": [
+    "FDA-DISS-1997 p6-6",
+    "ICH-M13A p5-5",
+    "ICH-M13A p9-10"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-04",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What threshold of toxicological concern (TTC) applies to a mutagenic impurity under ICH M7 for lifetime exposure?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.187000000034459,
+   "retrieved": [
+    "ICH-M13A p1-3",
+    "ICH-M13A p3-4",
+    "ICH-M9 p1-3"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-05",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "When is a drug substance considered highly soluble under ICH M9?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.577999999979511,
+   "retrieved": [
+    "FDA-NITRO-2024 p34-35",
+    "FDA-NITRO-2024 p34-34",
+    "ICH-Q3DR2 p5-5"
+   ],
+   "retrieval_hit": false,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 34,
+     "page_end": 34,
+     "text": "The BCS categorizes drug substances into one of four BCS classes: class I: high solubility, high permeability; class II: low solubility, high permeability; class III: high solubility, low permeability; class IV: low solubility, low permeability."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-06",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What dissolution criteria does FDA describe for immediate-release products containing high-solubility drug substances?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 3.344000000040978,
+   "retrieved": [
+    "FDA-NITRO-2024 p31-32",
+    "FDA-NITRO-2024 p34-34",
+    "FDA-NITRO-2024 p35-36"
+   ],
+   "retrieval_hit": false,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 35,
+     "page_end": 36,
+     "text": "control dissolution medium and multimedia of pH 1.2, 4.5, and 6.8) may be sufficient to demonstrate BA or BE and support a formulation change."
+    },
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 35,
+     "page_end": 36,
+     "text": "comparative dissolution testing of the pre- and post-change products (in quality control dissolution medium and multimedia of pH 1.2, 4.5, and 6.8), may be sufficient to demonstrate BA or BE."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-07",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What are the bioequivalence acceptance limits for the 90% confidence interval under ICH M13A?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.25,
+   "retrieved": [
+    "FDA-ANDA-STAB-2014 p7-7",
+    "ICH-Q3DR2 p6-6",
+    "FDA-NITRO-2024 p32-33"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-08",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What does FDA say about extrapolating shelf life in ANDA stability studies?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.3589999999385327,
+   "retrieved": [
+    "FDA-DISS-HS-2018 p7-7",
+    "FDA-DISS-1997 p6-7",
+    "FDA-DISS-HS-2018 p6-7"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-09",
+   "kind": "code trap",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "Which ICH guideline covers elemental impurities and which covers residual solvents?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.547000000020489,
+   "retrieved": [
+    "ICH-M13A p1-3",
+    "ICH-M9 p1-3",
+    "ICH-M13A p3-4"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-10",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What steps does FDA recommend manufacturers take to assess nitrosamine risk in drug products?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.094000000040978,
+   "retrieved": [
+    "FDA-PV-2011 p6-6",
+    "FDA-PV-2011 p4-5",
+    "ICH-M13A p6-6"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-14",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What are the three stages of process validation in FDA's guidance?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 1.952999999979511,
+   "retrieved": [
+    "FDA-NITRO-2024 p19-20",
+    "FDA-NITRO-2024 p19-19",
+    "FDA-NITRO-2024 p26-27"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-17",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What acceptable intake limit does FDA recommend if a nitrosamine's own limit cannot be determined?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.172000000020489,
+   "retrieved": [
+    "ICH-M13A p5-5",
+    "ICH-M13A p9-10",
+    "FDA-DISS-1997 p6-6"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-18",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What should the number of subjects in a bioequivalence study be based on?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.4219999999040738,
+   "retrieved": [
+    "FDA-NITRO-2024 p33-33",
+    "FDA-ANDA-STAB-2014 p11-12",
+    "ICH-M7R2 p18-18"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-19",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "How should chewable tablets be given in a bioequivalence study with respect to drinking water?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.125,
+   "retrieved": [
+    "ICH-Q3DR2 p34-34",
+    "ICH-Q3DR2 p33-34",
+    "ICH-Q3DR2 p56-57"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-20",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What pH should a dissolution medium have to simulate gastric fluid?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.5780000000959262,
+   "retrieved": [
+    "FDA-NITRO-2024 p34-35",
+    "FDA-NITRO-2024 p35-36",
+    "FDA-NITRO-2024 p34-34"
+   ],
+   "retrieval_hit": false,
+   "offered": 1,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-NITRO-2024",
+     "page_start": 35,
+     "page_end": 35,
+     "text": "If the product contains an API that is classified as BCS I, II, or III,\u2079\u00b9 and the reformulation incorporates a pH modifier,\u2079\u00b2 or one of the specific antioxidants studied in FDA-supported research (ascorbic acid, \u03b1-tocopherol, propyl gallate, or cysteine hydrochloride), in an amount no more than 10 mg per dose or maximum daily exposure (whichever is lower),\u2079\u00b3 submitting comparative dissolution testing data on the pre- and post-change products (in quality control dissolution medium and multimedia of pH 1.2, 4.5 and 6.8) may be sufficient to demonstrate BA or BE, consistent with \u00a7 320.24(b)(6), and support the formulation change for the product."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-21",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "How are acceptable intakes handled when there are three or more Class 2 or Class 3 mutagenic impurities?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.312000000034459,
+   "retrieved": [
+    "ICH-M9 p8-8",
+    "ICH-M9 p16-17",
+    "ICH-M13A p9-10"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-22",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "How should high permeability be demonstrated when an in vitro cell system is used?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 3.375,
+   "retrieved": [
+    "FDA-NITRO-2024 p33-34",
+    "FDA-NITRO-2024 p34-34",
+    "FDA-NITRO-2024 p35-36"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-23",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "Does tablet shape affect how easy a product is to swallow?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.218999999924563,
+   "retrieved": [
+    "FDA-NITRO-2024 p33-34",
+    "FDA-NITRO-2024 p34-35",
+    "FDA-NITRO-2024 p33-33"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-24",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "Why does facility design have to be settled before process performance qualification?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 2.51500000001397,
+   "retrieved": [
+    "ICH-Q9R1 p25-26",
+    "ICH-Q9R1 p28-29",
+    "ICH-Q9R1 p15-15"
+   ],
+   "retrieval_hit": false,
+   "offered": 3,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 25,
+     "page_end": 25,
+     "text": "To determine appropriate zones when designing buildings and facilities, e.g., \u2022 flow of material and personnel; \u2022 minimize contamination; \u2022 pest control measures; \u2022 prevention of mix-ups; \u2022 open versus closed equipment; \u2022 clean rooms versus isolator technologies; \u2022 dedicated or segregated facilities / equipment."
+    },
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 26,
+     "page_end": 26,
+     "text": "Qualification of facility/equipment/utilities\n\nTo determine the scope and extent of qualification of facilities, buildings, and production equipment and/or laboratory instruments (including proper calibration methods)."
+    },
+    {
+     "source": "ICH-Q9R1",
+     "page_start": 28,
+     "page_end": 28,
+     "text": "To ensure that facility infrastructure and equipment are suitable and designed for robust manufacturing (this includes packaging and testing) (see Annex II.4);"
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-25",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What has to be documented before a change to a validated process is implemented?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 3.422000000020489,
+   "retrieved": [
+    "ICH-Q9R1 p1-3",
+    "ICH-M7R2 p1-2",
+    "ICH-M7R2 p18-18"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-26",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What batch size is suggested for the pilot batches of a nonsterile cream or gel in an ANDA stability study?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 3.0160000000614673,
+   "retrieved": [
+    "FDA-DISS-1997 p6-7",
+    "FDA-BA-2022 p4-4",
+    "FDA-DISS-1997 p12-14"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-27",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "How should the individual enantiomers of a racemic drug be handled in bioavailability studies?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.5469999999040738,
+   "retrieved": [
+    "ICH-Q3DR2 p6-6",
+    "ICH-Q3DR2 p44-45",
+    "ICH-Q3DR2 p81-81"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-28",
+   "kind": "definition",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "What is risk ranking and filtering used for in quality risk management?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.297000000020489,
+   "retrieved": [
+    "FDA-PV-2011 p10-10",
+    "FDA-PV-2011 p14-14",
+    "FDA-PV-2011 p22-22"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-29",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "On which study was the permitted daily exposure for cyclopentyl methyl ether based?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.1570000000065193,
+   "retrieved": [
+    "ICH-M13A p12-13",
+    "ICH-M13A p9-10",
+    "ICH-M13A p13-13"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-30",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "May FDA recommend a temporary acceptable intake for a nitrosamine during a public health concern?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.4209999999729916,
+   "retrieved": [
+    "ICH-M13A p9-10",
+    "FDA-BA-2022 p4-5",
+    "FDA-SIZE-2022 p4-5"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-31",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "Can components that share a common permitted concentration be used in any proportion in a formulation?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.5,
+   "retrieved": [
+    "FDA-BA-2022 p21-21",
+    "FDA-SIZE-2022 p9-10",
+    "ICH-M13A p20-21"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  },
+  {
+   "q_id": "GQ-32",
+   "kind": "reasoning",
+   "role": "cross",
+   "project": "PRJ-002",
+   "question": "How can quality risk management help set specifications and critical process parameters?",
+   "answered": true,
+   "withheld": false,
+   "retried": false,
+   "model_failed": false,
+   "seconds": 1.9070000000065193,
+   "retrieved": [
+    "FDA-PV-2011 p10-10",
+    "FDA-PV-2011 p11-11",
+    "FDA-PV-2011 p13-14"
+   ],
+   "retrieval_hit": false,
+   "offered": 2,
+   "removed": 0,
+   "quotes": [
+    {
+     "source": "FDA-PV-2011",
+     "page_start": 10,
+     "page_end": 10,
+     "text": "With a lifecycle approach to process validation that employs risk based decision making throughout that lifecycle, the perception of criticality as a continuum rather than a binary state is more useful."
+    },
+    {
+     "source": "FDA-PV-2011",
+     "page_start": 10,
+     "page_end": 10,
+     "text": "The degree of control over those attributes or parameters should be commensurate with their risk to the process and process output."
+    }
+   ],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": []
+  },
+  {
+   "q_id": "GQ-33",
+   "kind": "table value",
+   "role": "cross",
+   "project": "PRJ-001",
+   "question": "What paddle or basket stirring rate is used in the standard dissolution method for highly soluble products?",
+   "answered": false,
+   "withheld": true,
+   "retried": true,
+   "model_failed": false,
+   "seconds": 2.297000000020489,
+   "retrieved": [
+    "FDA-NITRO-2024 p34-34",
+    "FDA-NITRO-2024 p34-35",
+    "ICH-Q3CR9 p10-10"
+   ],
+   "retrieval_hit": false,
+   "offered": 0,
+   "removed": 0,
+   "quotes": [],
+   "on_evidence": false,
+   "contains": false,
+   "relevant_quotes": 0,
+   "notes": [
+    "The language model's first reply picked nothing, so it was asked a second time.",
+    "The language model chose no passage as an answer to the question."
+   ]
+  }
+ ]
+}
