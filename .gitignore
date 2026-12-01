@@ -44,6 +44,7 @@ Thumbs.db
 node_modules/
 frontend/dist/
 reports/
+research_notes/
 *.tsbuildinfo
 
 # Excel lock files (created while a workbook is open)
