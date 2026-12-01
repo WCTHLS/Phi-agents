@@ -1,0 +1,4 @@
+id,question_as_you_would_ask_it,what_you_are_doing_when_you_ask,document_that_answers_it,page_or_section,answer_must_include,answerable_from_the_documents,cost_of_a_wrong_answer,how_often_you_need_this,how_you_find_it_today,notes
+EXAMPLE-1,"(example) What is the limit for X in a given product type?","Preparing a regulatory response","(document title and version)","(page or table number)","(the value, its unit, and any condition that applies)",yes,high,weekly,"(search the PDF, ask a colleague, ...)","Delete the three EXAMPLE rows before sending back"
+EXAMPLE-2,"(example) How do two guidelines differ on topic Y?","Comparing requirements across regions","(both documents)","(sections)","(the difference, with both sources)",partly,medium,monthly,"",""
+EXAMPLE-3,"(example) A question the documents do NOT answer","Checking whether the library covers a topic","(none)","","The right response is to say it is not covered",no,low,rarely,"",""
